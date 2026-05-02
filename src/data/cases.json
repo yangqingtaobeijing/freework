@@ -1,0 +1,408 @@
+[
+  {
+    "id": "peter-adeney",
+    "name": "Peter Adeney",
+    "nickname": "Mr. Money Mustache",
+    "avatar": "/avatars/peter-adeney.svg",
+    "country": "美国",
+    "flag": "🇺🇸",
+    "region": "international",
+    "retiredAge": 30,
+    "retiredYear": 2005,
+    "category": "investment",
+    "freelancerType": null,
+    "tags": ["FIRE先驱", "指数基金", "极简生活", "博客"],
+    "summary": "通过 70% 储蓄率和指数基金投资，在 30 岁实现财务自由，成为 FIRE 运动标杆人物。",
+    "story": "Peter Adeney 曾是一名软件工程师，与妻子共同工作了约 9 年。他们将收入的 70% 存起来，投资于低成本指数基金，同时践行极简生活——骑自行车通勤、自己动手维修房屋、减少不必要消费。2005 年，他在积累约 80 万美元净资产后正式退休。2011 年开设博客 Mr. Money Mustache，分享他的理财哲学，意外成为全球最有影响力的 FIRE 博客之一。",
+    "financialDetails": {
+      "retirementFund": "$800,000",
+      "annualSpending": "$25,000",
+      "savingsRate": "70%",
+      "incomeSource": "投资回报 + 博客广告收入"
+    },
+    "links": {
+      "website": "https://www.mrmoneymustache.com",
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": true
+  },
+  {
+    "id": "pieter-levels",
+    "name": "Pieter Levels",
+    "nickname": "levelsio",
+    "avatar": "/avatars/pieter-levels.svg",
+    "country": "荷兰",
+    "flag": "🇳🇱",
+    "region": "international",
+    "retiredAge": 28,
+    "retiredYear": 2015,
+    "category": "indie-hacker",
+    "freelancerType": null,
+    "tags": ["独立开发", "数字游民", "SaaS", "远程工作"],
+    "summary": "独立开发 NomadList、RemoteOK 等产品，年收入超百万美元，成为独立开发者标杆。",
+    "story": "Pieter Levels 是荷兰独立开发者，以「12 个月 12 个创业项目」挑战闻名。他在旅行中发现数字游民缺乏工具支持，于是创建了 NomadList（游民城市排名）和 RemoteOK（远程工作招聘板）。这些产品完全由他一人开发和运营，依靠订阅和广告实现年收入超过 300 万美元。他倡导极简技术栈和快速迭代。",
+    "financialDetails": {
+      "retirementFund": "产品持续收入",
+      "annualSpending": "约 $50,000",
+      "savingsRate": "90%+",
+      "incomeSource": "NomadList 订阅 + RemoteOK 招聘广告"
+    },
+    "links": {
+      "website": "https://levels.io",
+      "twitter": "https://twitter.com/levelsio",
+      "youtube": null,
+      "product": "https://nomadlist.com"
+    },
+    "featured": true
+  },
+  {
+    "id": "kristy-bryce",
+    "name": "Kristy Shen & Bryce Leung",
+    "nickname": "Millennial Revolution",
+    "avatar": "/avatars/kristy-bryce.svg",
+    "country": "加拿大",
+    "flag": "🇨🇦",
+    "region": "international",
+    "retiredAge": 31,
+    "retiredYear": 2015,
+    "category": "investment",
+    "freelancerType": null,
+    "tags": ["FIRE", "环球旅行", "指数基金", "作家"],
+    "summary": "从贫困移民到 31 岁百万富翁退休，靠投资组合环游世界，著有畅销书《Quit Like a Millionaire》。",
+    "story": "Kristy Shen 出生于中国四川，4 岁移民加拿大。她和丈夫 Bryce 都是计算机工程师。他们选择不买房，将省下的钱投资于 ETF 指数基金组合。2015 年，31 岁时积累了超过 100 万加元，辞职开始环游世界。他们创办 Millennial Revolution 博客，出版《Quit Like a Millionaire》，成为加拿大最知名的 FIRE 夫妻。",
+    "financialDetails": {
+      "retirementFund": "CAD $1,000,000+",
+      "annualSpending": "CAD $40,000",
+      "savingsRate": "65%",
+      "incomeSource": "投资组合 + 版税 + 博客"
+    },
+    "links": {
+      "website": "https://www.millennial-revolution.com",
+      "twitter": "https://twitter.com/MillenialRevolt",
+      "youtube": "https://www.youtube.com/@MillennialRevolution",
+      "product": null
+    },
+    "featured": true
+  },
+  {
+    "id": "pat-flynn",
+    "name": "Pat Flynn",
+    "nickname": "Smart Passive Income",
+    "avatar": "/avatars/pat-flynn.svg",
+    "country": "美国",
+    "flag": "🇺🇸",
+    "region": "international",
+    "retiredAge": 28,
+    "retiredYear": 2008,
+    "category": "content-creator",
+    "freelancerType": null,
+    "tags": ["播客", "被动收入", "在线课程", "联盟营销"],
+    "summary": "被裁员后通过博客、播客和在线课程建立被动收入帝国，年收入超 200 万美元。",
+    "story": "Pat Flynn 2008 年被建筑公司裁员，转而将自己备考建筑师的笔记做成网站，通过联盟营销获得第一桶金。之后创办 Smart Passive Income 播客和博客，成为被动收入领域最知名的教育者之一。他透明地公开每月收入报告，展示多元化收入来源。",
+    "financialDetails": {
+      "retirementFund": "多元化被动收入",
+      "annualSpending": "未公开",
+      "savingsRate": "60%+",
+      "incomeSource": "播客赞助 + 在线课程 + 联盟营销 + SaaS"
+    },
+    "links": {
+      "website": "https://www.smartpassiveincome.com",
+      "twitter": "https://twitter.com/PatFlynn",
+      "youtube": "https://www.youtube.com/@smartpassiveincome",
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "ali-abdaal",
+    "name": "Ali Abdaal",
+    "nickname": null,
+    "avatar": "/avatars/ali-abdaal.svg",
+    "country": "英国",
+    "flag": "🇬🇧",
+    "region": "international",
+    "retiredAge": 30,
+    "retiredYear": 2023,
+    "category": "content-creator",
+    "freelancerType": null,
+    "tags": ["YouTube", "生产力", "在线课程", "医生转型"],
+    "summary": "从医生转型 YouTuber，通过生产力内容和在线课程实现年收入超 500 万美元。",
+    "story": "Ali Abdaal 原是英国剑桥大学毕业的医生，2017 年开始在 YouTube 分享学习方法和生产力技巧。频道迅速增长到 500 万+ 订阅者。他开设了多个在线课程（如 Part-Time YouTuber Academy），年收入超过 500 万美元，于 2023 年辞去医生工作，全职做内容创作。著有《Feel Good Productivity》。",
+    "financialDetails": {
+      "retirementFund": "持续经营收入",
+      "annualSpending": "未公开",
+      "savingsRate": "未公开",
+      "incomeSource": "YouTube 广告 + 在线课程 + 图书版税 + 赞助"
+    },
+    "links": {
+      "website": "https://aliabdaal.com",
+      "twitter": "https://twitter.com/aliabdaal",
+      "youtube": "https://www.youtube.com/@aliabdaal",
+      "product": null
+    },
+    "featured": true
+  },
+  {
+    "id": "jason-winnie",
+    "name": "Jason & Winnie",
+    "nickname": "Go Curry Cracker",
+    "avatar": "/avatars/jason-winnie.svg",
+    "country": "美国",
+    "flag": "🇺🇸",
+    "region": "international",
+    "retiredAge": 38,
+    "retiredYear": 2013,
+    "category": "geo-arbitrage",
+    "freelancerType": null,
+    "tags": ["地理套利", "环球旅行", "税务优化", "FIRE"],
+    "summary": "38 岁退休后利用地理套利策略，在全球低成本地区旅居，实现零联邦税。",
+    "story": "Jason 曾是硅谷工程师，与台湾裔妻子 Winnie 一起在工作期间保持高储蓄率。2013 年退休后，他们选择在东南亚、台湾等低成本地区旅居，利用税务优化策略（如 Roth IRA Conversion Ladder）实现接近零联邦所得税。他们在博客上详细分享了这些策略。",
+    "financialDetails": {
+      "retirementFund": "约 $1,200,000",
+      "annualSpending": "$40,000",
+      "savingsRate": "70%",
+      "incomeSource": "投资回报 + 博客"
+    },
+    "links": {
+      "website": "https://www.gocurrycracker.com",
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "brandon-mad-fientist",
+    "name": "Brandon",
+    "nickname": "Mad Fientist",
+    "avatar": "/avatars/brandon.svg",
+    "country": "美国",
+    "flag": "🇺🇸",
+    "region": "international",
+    "retiredAge": 34,
+    "retiredYear": 2016,
+    "category": "investment",
+    "freelancerType": null,
+    "tags": ["FIRE", "税务优化", "播客", "软件工程师"],
+    "summary": "软件工程师通过极致税务优化策略在 34 岁退休，其博客和播客成为 FIRE 社区经典资源。",
+    "story": "Brandon 是一名软件工程师，他将对编程的分析思维应用到个人理财中，研究出多种税务优化策略来加速 FIRE 进程。他的博客 Mad Fientist 以深度的税务分析和数学建模著称，播客邀请了 FIRE 领域几乎所有知名人物。2016 年 34 岁正式退休后，他转而追求音乐创作等兴趣。",
+    "financialDetails": {
+      "retirementFund": "未公开",
+      "annualSpending": "约 $30,000",
+      "savingsRate": "75%",
+      "incomeSource": "投资回报"
+    },
+    "links": {
+      "website": "https://www.madfientist.com",
+      "twitter": "https://twitter.com/madfientist",
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "suzy-freelance-writer",
+    "name": "Suzy Zhang",
+    "nickname": "自由笔记",
+    "avatar": "/avatars/suzy-zhang.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 29,
+    "retiredYear": 2022,
+    "category": "freelancer",
+    "freelancerType": "writer",
+    "tags": ["自由撰稿", "公众号", "内容写作", "极简生活"],
+    "summary": "前互联网公司文案，29 岁辞职成为自由撰稿人，靠多平台写作实现月入 2 万+。",
+    "story": "Suzy 曾在北京某互联网大厂做品牌文案，工作 5 年后感到严重倦怠。她利用业余时间积累了多个平台的写作经验，建立了稳定的客户群。2022 年辞职后，通过为品牌撰写文案、运营个人公众号、投稿自媒体平台等方式，月收入稳定在 2-3 万元。她搬到了成都，过着低成本但自由的生活。",
+    "financialDetails": {
+      "retirementFund": "约 50 万元存款",
+      "annualSpending": "约 12 万元",
+      "savingsRate": "50%",
+      "incomeSource": "品牌文案 + 公众号 + 自媒体投稿"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "lao-wang-developer",
+    "name": "王明远",
+    "nickname": "独立开发者老王",
+    "avatar": "/avatars/lao-wang.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 33,
+    "retiredYear": 2023,
+    "category": "indie-hacker",
+    "freelancerType": null,
+    "tags": ["独立开发", "SaaS", "效率工具", "远程工作"],
+    "summary": "前大厂程序员，33 岁靠多款效率工具 App 的被动收入实现退休，月入 5 万+。",
+    "story": "王明远曾在腾讯和字节跳动担任高级前端工程师。工作期间，他利用周末开发了多款效率工具类 App，上架 App Store 和各大应用市场。随着用户量增长，订阅收入逐渐超过工资。2023 年，当月被动收入稳定超过 5 万元后，他选择辞职，搬到大理全职维护产品。",
+    "financialDetails": {
+      "retirementFund": "约 200 万元 + 产品持续收入",
+      "annualSpending": "约 15 万元",
+      "savingsRate": "70%",
+      "incomeSource": "App 订阅收入 + 广告"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": true
+  },
+  {
+    "id": "li-mei-designer",
+    "name": "李梅",
+    "nickname": "梅子设计",
+    "avatar": "/avatars/li-mei.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 30,
+    "retiredYear": 2023,
+    "category": "freelancer",
+    "freelancerType": "designer",
+    "tags": ["UI设计", "品牌设计", "Figma", "远程接单"],
+    "summary": "前 UI 设计师，30 岁辞职做自由设计师，服务海外客户，月入 3 万+。",
+    "story": "李梅在上海某设计公司工作 6 年，积累了扎实的 UI/UX 设计能力。她通过 Dribbble 和 Upwork 开始接海外项目，发现海外设计报价远高于国内。2023 年辞职后，她全职做自由设计师，主要服务欧美 SaaS 初创公司，按项目收费，月收入 3-5 万元。",
+    "financialDetails": {
+      "retirementFund": "约 80 万元存款",
+      "annualSpending": "约 10 万元",
+      "savingsRate": "60%",
+      "incomeSource": "设计项目 + Dribbble 接单"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "chen-hao-fire",
+    "name": "陈浩",
+    "nickname": "极简 FIRE 先行者",
+    "avatar": "/avatars/chen-hao.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 35,
+    "retiredYear": 2024,
+    "category": "lean-fire",
+    "freelancerType": null,
+    "tags": ["极简FIRE", "指数基金", "低欲望", "二线城市"],
+    "summary": "35 岁攒够 150 万，搬到二线城市过极简生活，年支出仅 6 万元实现 Lean FIRE。",
+    "story": "陈浩在深圳做了 10 年程序员，期间保持月支出 3000-5000 元的极简生活。他将大部分收入投入沪深 300 和标普 500 指数基金。当存款达到 150 万元时，他计算按 4% 法则每年可取 6 万元，足以覆盖在成都的生活开支。2024 年辞职后，他每天读书、健身、学画画，偶尔做一些技术咨询补充收入。",
+    "financialDetails": {
+      "retirementFund": "150 万元",
+      "annualSpending": "6 万元",
+      "savingsRate": "80%",
+      "incomeSource": "指数基金分红 + 偶尔技术咨询"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "zhang-yi-realtor",
+    "name": "张毅",
+    "nickname": "包租公小张",
+    "avatar": "/avatars/zhang-yi.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 36,
+    "retiredYear": 2021,
+    "category": "real-estate",
+    "freelancerType": null,
+    "tags": ["房产投资", "租金收入", "被动收入", "杠杆"],
+    "summary": "利用早期房产红利，持有 5 套出租房，月租金收入 3 万+ 实现 36 岁退休。",
+    "story": "张毅 2010 年大学毕业后进入房地产行业工作，对市场有深入了解。他在 2012-2016 年间陆续购入 5 套小户型公寓用于出租，利用贷款杠杆最大化投资回报。随着房价上涨和租金稳定增长，到 2021 年月租金收入已超过 3 万元，覆盖所有房贷和生活支出后仍有盈余，于是辞去工作。",
+    "financialDetails": {
+      "retirementFund": "5 套房产（总值约 800 万元）",
+      "annualSpending": "约 20 万元",
+      "savingsRate": "历史平均 50%",
+      "incomeSource": "房租收入"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "emma-digital-nomad",
+    "name": "Emma Thompson",
+    "nickname": null,
+    "avatar": "/avatars/emma.svg",
+    "country": "英国",
+    "flag": "🇬🇧",
+    "region": "international",
+    "retiredAge": 32,
+    "retiredYear": 2022,
+    "category": "geo-arbitrage",
+    "freelancerType": null,
+    "tags": ["数字游民", "地理套利", "东南亚", "远程工作"],
+    "summary": "英国营销经理转型远程工作者，利用地理套利在东南亚低成本生活实现半退休。",
+    "story": "Emma 在伦敦做了 8 年数字营销经理，年薪约 6 万英镑但生活成本极高。新冠疫情期间开始远程工作后，她意识到可以保持英国客户的收入水平，同时在生活成本仅为伦敦 1/4 的泰国清迈生活。2022 年她彻底搬到东南亚，每周只工作 20 小时，收入仍覆盖所有开支并有大量盈余。",
+    "financialDetails": {
+      "retirementFund": "£200,000 + 持续收入",
+      "annualSpending": "£12,000",
+      "savingsRate": "70%",
+      "incomeSource": "远程营销咨询"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  },
+  {
+    "id": "liu-xin-educator",
+    "name": "刘欣",
+    "nickname": "欣姐说英语",
+    "avatar": "/avatars/liu-xin.svg",
+    "country": "中国",
+    "flag": "🇨🇳",
+    "region": "domestic",
+    "retiredAge": 31,
+    "retiredYear": 2023,
+    "category": "freelancer",
+    "freelancerType": "educator",
+    "tags": ["在线教育", "英语教学", "知识付费", "小红书"],
+    "summary": "前英语培训机构老师，31 岁转型线上教育，通过录播课和 1v1 辅导月入 4 万+。",
+    "story": "刘欣在新东方工作 5 年，积累了丰富的英语教学经验。双减政策后她开始探索线上教学，通过小红书和抖音分享英语学习技巧积累粉丝，再导流到自己的录播课程和 1v1 辅导服务。2023 年，线上收入已远超之前的工资，她辞职在家全职做在线教育。",
+    "financialDetails": {
+      "retirementFund": "约 60 万元存款",
+      "annualSpending": "约 12 万元",
+      "savingsRate": "65%",
+      "incomeSource": "录播课 + 1v1辅导 + 平台广告"
+    },
+    "links": {
+      "website": null,
+      "twitter": null,
+      "youtube": null,
+      "product": null
+    },
+    "featured": false
+  }
+]

@@ -1,0 +1,44 @@
+.footer {
+  border-top: 1px solid var(--border-color);
+  padding: var(--space-3xl) 0 var(--space-xl);
+  background: var(--bg-secondary);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  text-align: center;
+}
+
+.logo {
+  font-size: var(--text-xl);
+  font-weight: 800;
+}
+
+.desc {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  margin-top: var(--space-xs);
+}
+
+.links {
+  display: flex;
+  gap: var(--space-xl);
+}
+
+.links a {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.links a:hover {
+  color: var(--text-primary);
+}
+
+.copy {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
